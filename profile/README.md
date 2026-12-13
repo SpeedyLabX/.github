@@ -1,81 +1,58 @@
-<!-- Optional: Add a banner image or logo -->
-<p align="center">
-  <!-- <img src="link_to_your_logo.png" alt="SpeedyLabX Logo" width="150"/> -->
-</p>
+![SpeedyLabX — AI Research Collective. Question. Experiment. Discover.](assets/profile-banner.svg)
 
-<h1 align="center">Welcome to SpeedyLabX</h1>
+[Research](#research-portfolio) · [Publications](#publications) · [Research practice](#research-practice) · [Collaboration](#collaboration)
 
-<p align="center">
-  <em>A student-led research group from FPT University, focused on Artificial Intelligence and academic exploration in Data Science.</em>
-  <br><br>
-  <img src="https://img.shields.io/badge/Status-Active-success" alt="Status">
-  <img src="https://img.shields.io/badge/University-FPT%20University-orange" alt="University">
-  <img src="https://img.shields.io/badge/Field-AI%20Research-blue" alt="Field">
-</p>
+## About the lab
 
----
+**SpeedyLabX** is a student-led AI research collective founded at FPT University, Vietnam, in 2025. Under the academic mentorship of Ms. Minh Thư, we investigate machine learning, data science, and real-world applications through collaborative experimentation and rigorous evaluation.
 
-### 📌 About Us
+Our interests span trustworthy and explainable AI, generalization, multimodal learning, forecasting, and sequential decision-making.
 
-**SpeedyLabX** was founded by a passionate group of undergraduate AI majors at FPT University. Operating under the mentorship of **Ms. Minh Thư**, our group aims to cultivate a research-driven mindset while building practical, impactful projects that bridge the gap between academic theory and real-world application.
+## Research portfolio
 
-Our core interests include:
-- **Machine Learning & Deep Learning:** From classical algorithms to advanced neural networks.  
-- **Data Science & Analytics:** Extracting meaningful insights from complex data.  
-- **Applied & Academic AI Research:** Conducting structured research aimed at publication.
+| Project | Research direction | Public status |
+| :--- | :--- | :--- |
+| [**SmokeNet**](https://github.com/SpeedyLabX/melbourne-air-quality-forecast) | Environmental intelligence · Transformer forecasting · XAI | Published · AJCAI 2025 |
+| [**Multimodal SER**](https://github.com/SpeedyLabX/ser-conformer-gat-xai) | Audio and text representations · Graph attention · Explainability | Research project |
+| [**IoT-DIAD**](https://github.com/SpeedyLabX/iot-diad-device-held-out) | Device-held-out evaluation · Intrusion detection · Conformal prediction | Public reproducibility repository |
+| [**Adaptive Preference MORL**](https://github.com/SpeedyLabX/adaptive-preference-morl) | Multi-objective reinforcement learning · Preference sampling · Controlled evaluation | Manuscript under submission |
 
-### 🎯 Our Mission
+### Research themes
 
-> To explore, experiment, and contribute to the AI landscape through disciplined research and real-world applications — fostering both individual growth and collective innovation.
+- **Trustworthy ML** — uncertainty quantification, robust evaluation, and generalization.
+- **Multimodal intelligence** — representation learning across complementary modalities.
+- **Decision-making and forecasting** — temporal modeling and controlled reinforcement learning studies.
+- **Applied AI** — methodological research motivated by real-world problems.
 
----
+## Publications
 
-### 🚀 Featured Research
+**Proactive Air Quality Forecasting and Health Alert System for Melbourne**
 
-Here are some of the projects we are actively developing and publishing.
+Gia-Hung Nguyen Le, Gia-Bao Pham Hoang, Tan-Phat Vo, Thu Le, and Nhu Nguyen.
 
-<details open>
-<summary><strong>Proactive Air Quality Forecasting and Health Alert System for Melbourne</strong> <img src="https://img.shields.io/badge/Status-Accepted-success" alt="Accepted"></summary>
+*AI 2025: Advances in Artificial Intelligence*, AJCAI 2025, Springer, LNAI 16370, pp. 444–457. Online publication: 25 November 2025; bibliographic year: 2026.
 
-> A comprehensive system leveraging multimodal data and explainable AI (XAI) to forecast air quality and issue proactive health alerts for the city of Melbourne, Australia.  
-> This project represents SpeedyLabX’s **first accepted academic paper**, officially accepted for publication at the **Australasian Joint Conference on Artificial Intelligence (AJCAI 2025)**.
+[Paper / DOI](https://doi.org/10.1007/978-981-95-4969-6_34) · [Repository](https://github.com/SpeedyLabX/melbourne-air-quality-forecast)
 
-- **Conference:** [**AJCAI 2025**](https://ajcai2025.org) — *Accepted Paper* 🎉  
-- **Tech Stack:** `Python`, `TensorFlow`, `XGBoost`, `SHAP`, `DiCE`  
-- **Repository:** [**melbourne-air-quality-forecast**](https://github.com/SpeedyLabX/melbourne-air-quality-forecast)  
-- **Keywords:** Multimodal Forecasting · Environmental AI · Explainability · Public Health  
+The [MORL repository](https://github.com/SpeedyLabX/adaptive-preference-morl) documents a controlled comparison with a frozen analysis plan, while [IoT-DIAD](https://github.com/SpeedyLabX/iot-diad-device-held-out) provides reproducible evaluation workflows and evidence. Consult individual repositories for current release and citation guidance. Unpublished manuscripts are not listed as publications.
 
-> This milestone marks the beginning of SpeedyLabX’s research publication journey, demonstrating our commitment to high-quality, reproducible, and socially impactful AI research.
+## Research practice
 
-</details>
+| 01 / Question | 02 / Experiment | 03 / Discover |
+| :--- | :--- | :--- |
+| Define problems, study literature, and establish evaluation plans. | Compare methods using controlled, transparent protocols. | Report evidence, limitations, and reproducibility with care. |
 
-<details>
-<summary><strong>Enhancing Multimodal Speech Emotion Recognition via a Conformer–GAT Fusion Architecture with XAI</strong></summary>
+Where possible, public repositories include configurations, tests, documentation, and citation guidance. Data, model checkpoints, and manuscript availability depend on licensing and publication restrictions.
 
-> A multimodal speech emotion recognition framework integrating acoustic and linguistic features through a Conformer–Graph Attention fusion architecture with explainability (XAI).  
-> Targeting submission to **IJCAI 2026**.
+## Collaboration
 
-- **Tech Stack:** `PyTorch`, `Transformers`, `SHAP`, `WavLM`, `BERT`
-- **Status:** `In Progress`
-- **Repository:** [**ser-conformer-gat-xai**](https://github.com/SpeedyLabX/ser-conformer-gat-xai)
+We primarily operate through university-supervised research and academic partnerships. For inquiries, contact a project author or our academic mentor through the relevant repository. Follow individual repository contribution and security guidelines.
 
-</details>
-
-*... more projects will be featured as they are developed.*
+[Explore repositories](https://github.com/orgs/SpeedyLabX/repositories) · [Organization](https://github.com/SpeedyLabX)
 
 ---
 
-### 🧭 Roadmap & Collaboration
+**SpeedyLabX / AI Research Collective**  
+FPT University · Vietnam
 
-We are actively expanding our internal research portfolio with the long-term goal of open-sourcing selected projects and contributing to the broader AI community.
-
-**SpeedyLabX is currently an internal research group.**  
-External collaboration is limited to academic partnerships and university-supervised projects.
-
-For inquiries, please reach out directly to a member of the team or our academic mentor.
-
----
-
-<p align="center">
-  <em>“Fostering the next generation of AI researchers from FPT University.”</em>
-</p>
+<sub>Portfolio reviewed 13 December 2026. Statuses reflect publicly documented information.</sub>
